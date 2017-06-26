@@ -30,10 +30,16 @@ A logging severity Level is an enumeration with the following values:
 - Fatal
 
 ## Sinks
-A Sink represents an output resource that the Logger will use to log messages to.  It provides the following interface:
+A Sink represents an output resource that the Logger will use to log messages to.
+### Interface
 ```Cpp
 void output (const std::string & value);
 ```
 
 ## Logger
 The Logger object provides the interface for logging messages within your application.  It supports logging messages of a varying severity level, filtering, formatting, and specifying the log message Sink.
+### Interface
+```Cpp
+void log (const Severity::Level & level, const std::string & message);
+void setThreshold (const Severity::Level & threshold);
+```
