@@ -7,6 +7,7 @@ Toolbox
  Log
  {
   Logger,
+  Sink,
   Severity
   {
    Level
