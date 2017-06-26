@@ -6,3 +6,7 @@
 - Be able to format a log message
 - Must account for thread safety
   - Must make sure there are not data races on the Loggers resources (log files, etc)
+
+## Future Features
+- Log file limits
+- Log file rotations
