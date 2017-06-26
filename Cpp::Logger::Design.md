@@ -1,5 +1,5 @@
 # Logger Design
-## Severity Level
+## Severity
 ### Levels
 - Trace
 - Debug
