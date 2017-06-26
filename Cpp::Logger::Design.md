@@ -1,4 +1,19 @@
 # Logger Design
+## Organization
+### Modules
+```
+Toolbox
+{
+ Log
+ {
+  Logger,
+  Severity
+  {
+   Level
+  }
+ }
+}
+```
 ## Severity
 ### Levels
 - Trace
