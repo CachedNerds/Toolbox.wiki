@@ -7,7 +7,11 @@ Toolbox
  Log
  {
   Logger,
-  Sink,
+  Sinks
+  {
+   Sink,
+   SyncStdOutSink
+  },
   Severity
   {
    Level
@@ -17,16 +21,19 @@ Toolbox
 ```
 ## Severity
 ### Levels
+A logging severity Level is an enumeration with the following values:
 - Trace
 - Debug
 - Info
 - Warning
 - Error
 - Fatal
-## Log Message Destination
-- Must be wrapped to control use of log resource
-- Must be a type of resource that is supported
-- Can create a Sink interface for defining different types of Sinks
-- Must be thread safe
-- Can define the << operator for sending data
-- Must be responsible for the lifecycle of the resource
+
+## Sinks
+A Sink represents an output resource that the Logger will use to log messages to.  It provides the following interface:
+```Cpp
+void output (const std::string & value);
+```
+
+## Logger
+The Logger object provides the interface for logging messages within your application.  It supports logging messages of a varying severity level, filtering, formatting, and specifying the log message Sink.
