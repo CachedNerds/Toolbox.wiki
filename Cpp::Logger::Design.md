@@ -33,7 +33,7 @@ A logging severity Level is an enumeration with the following values:
 A Sink represents an output resource that the Logger will use to log messages to.
 ### Interface
 ```Cpp
-void output (const std::string & value);
+void output (const std::string & message);
 ```
 
 ## Logger
