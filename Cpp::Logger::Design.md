@@ -2,21 +2,19 @@
 ## Organization
 ### Modules
 ```
-Toolbox
-{
- Log
- {
-  Logger,
-  Sinks
-  {
-   Sink,
-   SyncStdOutSink
-  },
-  Severity
-  {
-   Level
+Toolbox {
+  Log {
+    Logger,
+    Sinks {
+      Sink,
+      Sync {
+        StdOutSink
+      }
+    },
+    Severity {
+      Level
+    }
   }
- }
 }
 ```
 ## Severity
