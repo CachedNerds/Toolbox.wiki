@@ -13,10 +13,10 @@ Passing a thread-safe sink into a ThreadSafeProxySink => A ThreadSafeProxySink s
 
 Namespacing and usage:
 Building blocks:
-- Toolbox::Sink::BasicSink<OutputType>
-- Toolbox::Sink::ThreadSafeSink<OutputType>
-- Toolbox::Sink::ThreadSafeProxySink<SinkType>
+- Toolbox::Sink::BasicSink\<OutputType\>
+- Toolbox::Sink::ThreadSafeSink\<OutputType\>
+- Toolbox::Sink::ThreadSafeProxySink\<SinkType\>
 
 Freebees:
-- Toolbox::Sink::ConsoleSink : ThreadSafeSink<std::string>
-- Toolbox::Sink::FileSink : ThreadSafeSink<std::string>
+- Toolbox::Sink::ConsoleSink : ThreadSafeSink\<std::string\>
+- Toolbox::Sink::FileSink : ThreadSafeSink\<std::string\>
